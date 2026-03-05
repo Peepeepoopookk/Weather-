@@ -1,0 +1,5 @@
+﻿app/page.tsx(432,104): error TS2339: Property 'avgtemp_c' does not exist on type '{ maxtemp_c: number; mintemp_c: number; condition: { text: string; code: number; }; }'.
+components/layout/TopNav.tsx(20,15): error TS2345: Argument of type '() => () => boolean' is not assignable to parameter of type 'EffectCallback'.
+  Type '() => boolean' is not assignable to type 'void | Destructor'.
+    Type '() => boolean' is not assignable to type 'Destructor'.
+      Type 'boolean' is not assignable to type 'void | { [UNDEFINED_VOID_ONLY]: never; }'.
